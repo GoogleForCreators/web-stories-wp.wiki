@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('moment', 'wp-api-fetch', 'wp-date', 'wp-i18n'), 'version' => '06c814f9570eaa9749d5da2c695581ad');
